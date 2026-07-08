@@ -19,3 +19,6 @@ __pycache__/
 # Temp
 tmp/
 temp/
+
+# gstack symlinks (not supported on Windows)
+opencode/skills/gstack/connect-chrome
